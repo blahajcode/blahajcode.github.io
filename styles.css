@@ -59,8 +59,7 @@ header {
 
 /* Main Content */
 main {
-    max-width: 1200px;
-    margin: 0 auto;
+    width: 100%;
 }
 
 /* Hero Section */
@@ -73,6 +72,7 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 100%;
 }
 
 .hero-content h1 {
@@ -108,9 +108,7 @@ main {
 .about {
     padding: 5rem 2rem;
     background-color: white;
-    margin: 3rem auto;
-    border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    width: 100%;
 }
 
 .about h2 {
@@ -161,8 +159,7 @@ main {
     background-color: #f9f9f9;
     margin: 3rem auto;
     border-radius: 10px;
-}
-
+}width: 100%
 .projects h2 {
     font-size: 2.5rem;
     text-align: center;
@@ -218,8 +215,7 @@ main {
     color: white;
     text-align: center;
     border-radius: 10px;
-    margin: 3rem auto;
-}
+    width: 100%
 
 .contact h2 {
     font-size: 2.5rem;
